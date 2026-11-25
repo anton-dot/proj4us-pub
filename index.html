@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proj4Us Portfolio</title>
+<link rel="icon" href="releases/v1.1.0-2/favicon.png">
+<main><a id="app" href="releases/v1.1.0-2/">Открыть Proj4Us Portfolio</a></main>
+<script>
+(async () => {
+  const link = document.getElementById('app');
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4000);
+  try {
+    const url = new URL('version.json', document.baseURI);
+    url.searchParams.set('check', Date.now());
+    const response = await fetch(url, {cache: 'no-store', signal: controller.signal});
+    if (response.ok) {
+      const data = await response.json();
+      if (data.app_name === 'proj4us' && /^\d{1,9}\.\d{1,9}\.\d{1,9}$/.test(data.version) &&
+          /^\d{1,9}$/.test(data.build_number)) {
+        link.href = 'releases/v' + data.version + '-' + data.build_number + '/';
+      }
+    }
+  } catch (_) { /* The bundled release link also works without a manifest response. */ }
+  finally { clearTimeout(timer); }
+  location.replace(link.href + location.hash);
+})();
+</script>
+</html>

@@ -1,0 +1,80 @@
+Proj4Us Free Use, No Fork License
+Version 1.0, 28 June 2026
+
+Copyright (c) 2026 Kurakin A.S. (Куракин А.С.)
+All rights reserved.
+
+1. Permission to Use
+
+The copyright holder grants you a worldwide, perpetual, royalty-free,
+non-exclusive license to use Proj4Us (the "Software") for any lawful purpose,
+including personal, educational, internal, public-sector, and commercial use,
+subject to this License. No license fee may be charged by the copyright holder
+for such use under this version of the License.
+
+You may make copies reasonably necessary to install, run, test, and back up the
+Software.
+
+2. Attribution
+
+You must preserve this License, all copyright notices, and all author
+attribution included in the Software and its user interface.
+
+You may not remove, replace, obscure, falsify, or misrepresent the authorship of
+the Software. You may not claim that you or any third party authored the
+Software or any substantial part of it.
+
+3. No Forks or Independent Derivatives
+
+You may not publish, distribute, release, sublicense, sell, lease, host as a
+competing product, or maintain an independent fork or derivative distribution
+of the Software, whether modified or unmodified.
+
+You may not present a modified copy as an official or alternative version of
+Proj4Us.
+
+Private source-code changes are permitted only for evaluation, local testing,
+or preparing a contribution to the official Proj4Us repository. Such changes
+may not be independently released or distributed.
+
+4. Contributions
+
+You may propose changes to the official Proj4Us repository through pull
+requests or patches accepted by its maintainer. Submitting a contribution
+grants the copyright holder a perpetual, worldwide, royalty-free, irrevocable
+license to use, modify, reproduce, distribute, and relicense that contribution
+as part of Proj4Us.
+
+Permission to contribute does not grant permission to maintain or distribute an
+independent fork. A repository copy or branch used to prepare a contribution
+must not be promoted, released, deployed, or maintained as a separate project.
+
+5. Third-Party Components
+
+Third-party libraries and assets included with the Software remain subject to
+their respective licenses. This License applies only to material for which
+Kurakin A.S. (Куракин А.С.) owns the copyright.
+
+6. No Trademark License
+
+This License does not grant permission to use the Proj4Us name, logo, or other
+branding for another product, service, or independent distribution.
+
+7. Termination
+
+Your rights under this License terminate automatically if you violate its
+terms. Upon termination, you must stop using and delete all copies of the
+Software, except copies whose retention is required by law.
+
+8. Disclaimer of Warranty and Limitation of Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE
+COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+ARISING FROM THE SOFTWARE OR ITS USE.
+
+9. Scope
+
+This is a custom source-available license. It is not an OSI-approved open-source
+license. No rights are granted except those expressly stated above.
