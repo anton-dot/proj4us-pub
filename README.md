@@ -1,13 +1,17 @@
 # Proj4Us Portfolio
 
-Версия **1.2.0+3**. Планирование проектов и загрузки команды.
+Планирование проектов и загрузки команды.
 
 - [Открыть веб-приложение](https://plan.kurakin.pro/)
-- [Скачать для Windows x64 (ZIP)](https://plan.kurakin.pro/downloads/Proj4Us-1.2.0-3-windows-x64.zip)
-- [Контрольная сумма SHA-256](https://plan.kurakin.pro/downloads/Proj4Us-1.2.0-3-windows-x64.zip.sha256)
+- [Установить Proj4Us для Windows x64](https://github.com/anton-dot/proj4us-pub/releases/latest/download/Proj4Us-Setup.exe)
+- [Описание последнего выпуска и SHA-256](https://github.com/anton-dot/proj4us-pub/releases/latest)
 
-В Windows распакуйте весь ZIP в отдельную папку и запустите `proj4us.exe`.
-Если Windows сообщает об отсутствии `VCRUNTIME140` или `MSVCP140`, установите
-Microsoft Visual C++ Redistributable x64. Рабочие базы не входят в дистрибутив.
+В Windows запустите `Proj4Us-Setup.exe`. Установщик не требует прав администратора.
+После установки приложение проверяет обновления и предлагает установить их
+с вашего согласия. При переходе с ZIP запустите установщик один раз вручную.
+
+**Перед первым запуском версии с доской** закройте старую версию и сделайте копию
+файла SQLite. При открытии формат базы обновляется до версии 16. Обновлённый файл
+не предназначен для более ранних версий приложения.
 
 Автор: Куракин А.С. [Лицензия](LICENSE.txt).
